@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The American Frontier: From Notes to a Formal Essay | KingCretot Experience</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1F3D;--navyband:#0A2540;--gold:#C9A84C;--blue:#0047BA;--red:#DB2F30;--maroon:#7a1f20;
+--cream:#FAF7EF;--ink:#232A38;--muted:#6E7686;--line:#DFD8C6;
+--display:'Cormorant Garamond',Georgia,serif;--ui:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;padding:0;height:100%}
+body{background:var(--cream);color:var(--ink);font-family:var(--ui);line-height:1.45;font-size:20px;display:flex;flex-direction:column;min-height:100vh}
+.top{background:var(--navyband);display:flex;align-items:center;gap:14px;padding:10px 22px;flex:none}
+.kc{width:34px;height:34px;flex:none;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:var(--display);font-weight:700;font-size:15px}
+.tabs{display:flex;gap:8px;margin-left:8px}
+.tab{font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;border-radius:999px;color:#9fb0cc;border:1.5px solid #2c4468;background:transparent;cursor:pointer;font-family:var(--ui)}
+.tab.on.t1{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.tab.on.t2{background:#e8c9c9;color:var(--maroon);border-color:#e8c9c9}
+.top .nb{margin-left:auto;font-size:13px;font-weight:700;color:var(--navy);background:var(--gold);padding:7px 14px;border-radius:999px;text-decoration:none}
+.prog{height:6px;background:#d9d2bd;flex:none}.prog i{display:block;height:100%;width:0;background:var(--navy);transition:width .25s}
+body.p2 .prog i{background:var(--maroon)}
+.main{flex:1;display:grid;grid-template-columns:1fr;gap:0;min-height:0}
+body.p2 .main.hascover{grid-template-columns:1.15fr 1fr}
+.stage{padding:26px 34px 20px;overflow:auto}
+.kick{display:inline-block;font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:var(--blue);background:#EAF3FF;padding:5px 14px;border-radius:999px;margin-bottom:10px}
+body.p2 .kick{color:var(--maroon);background:#FBEAEA}
+h1,h2{font-family:var(--display);color:var(--navy);margin:0 0 12px;line-height:1.05}
+h1{font-size:54px}h2{font-size:44px}
+p{margin:0 0 12px}
+.big{font-size:24px}
+.cards{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0}
+.card{flex:1;min-width:230px;border-radius:14px;padding:20px 22px;color:#fff}
+.card.c1{background:var(--navy);border-bottom:6px solid var(--gold)}
+.card.c2{background:var(--maroon);border-bottom:6px solid var(--gold)}
+.card b{display:block;font-family:var(--display);font-size:32px;line-height:1.05;margin:4px 0 6px}
+.card small{font-size:12.5px;letter-spacing:3px;text-transform:uppercase;font-weight:700;opacity:.85}
+.facts{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0}
+.fact{flex:1;min-width:200px;border:2px solid var(--line);border-radius:14px;padding:24px 16px;text-align:center;background:#fff}
+.fact b{display:block;font-family:var(--display);font-size:44px;color:var(--navy);line-height:1}
+.fact span{font-size:18px;color:var(--muted)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 18px}
+.chip{background:#fff;border:2px solid var(--navy);border-radius:999px;padding:8px 18px;font-size:19px;color:var(--navy);font-weight:600}
+.q{background:#fff;border-left:6px solid var(--gold);padding:14px 20px;border-radius:0 10px 10px 0;font-size:24px;margin:10px 0 8px;font-family:var(--display);font-weight:600;color:var(--navy)}
+button.rev{font-family:var(--ui);font-size:15px;font-weight:700;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:999px;padding:8px 20px;cursor:pointer;margin:0 0 8px}
+button.rev:hover{background:var(--navy);color:#fff}
+.ans{display:none;background:#EAFBF3;border-left:6px solid #2E7D32;border-radius:0 10px 10px 0;padding:12px 20px;font-size:21px;margin:0 0 14px}
+.ans.show{display:block}
+.rowq{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;align-items:start;margin-bottom:8px}
+.rowq .q{margin:0;font-size:20px;padding:10px 16px}
+.rowq .a{display:none;background:#EAFBF3;border-left:6px solid #2E7D32;padding:10px 16px;border-radius:0 10px 10px 0;font-size:19px}
+.rowq .a.show{display:block}
+.rowq button.rev{margin:0;align-self:center;justify-self:start}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.tile{border:2px solid var(--line);background:#fff;border-radius:14px;padding:16px 18px;cursor:pointer;text-align:left;font-family:var(--ui);font-size:19px;color:var(--ink)}
+.tile .tn{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:30px;font-weight:700;color:var(--navy)}
+.tile .tn i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px}
+.tile .tx{display:none;margin-top:8px;font-size:19px;color:#1a3a6b}
+.tile.show .tx{display:block}
+.bigq{background:var(--navy);color:#fff;border-radius:14px;padding:16px 22px;font-family:var(--display);font-size:30px;margin:10px 0}
+.bigq small{display:block;font-family:var(--ui);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.divider{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:60vh;background:repeating-linear-gradient(135deg,#FFF8E8,#FFF8E8 22px,#FBEFCB 22px,#FBEFCB 44px);border-top:8px solid var(--gold);border-bottom:8px solid var(--gold);padding:30px;margin:-26px -34px}
+.divider .dn{font-size:14px;letter-spacing:5px;text-transform:uppercase;font-weight:700;color:#8a6a1a}
+.divider h1{font-size:62px;margin:8px 0}
+.divider p{max-width:620px;color:#5c4b12;font-size:22px}
+button.go{font-family:var(--ui);font-weight:700;font-size:18px;color:#fff;background:var(--maroon);border:0;border-radius:999px;padding:14px 30px;cursor:pointer;margin-top:10px}
+/* doc cards */
+.docs{display:grid;grid-template-columns:1fr;gap:12px;margin:12px 0}
+.doc{border:2.5px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff;cursor:default;text-align:left;font-family:var(--ui);color:var(--ink);position:relative}
+.doc .dt{display:block;font-family:var(--display);font-size:26px;font-weight:700;color:var(--navy);line-height:1.05}
+.doc .da{display:block;font-size:15px;color:var(--muted);margin:3px 0 6px}
+.doc .dl{display:block;font-size:17px}
+.doc .tag{display:inline-block;margin-bottom:5px;font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:700;color:var(--maroon);background:#FBEAEA;border-radius:999px;padding:2px 9px}
+.doc.on{border-color:var(--maroon);background:#FFF6F6;box-shadow:0 0 0 3px #f3d4d4}
+.count{font-size:17px;color:var(--muted);margin-top:4px}
+.count b{color:var(--maroon)}
+.lensbar{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 14px}
+.lensbtn{font-family:var(--ui);font-weight:700;font-size:17px;border:2.5px solid var(--maroon);color:var(--maroon);background:#fff;border-radius:999px;padding:9px 20px;cursor:pointer}
+.lensbtn.on{background:var(--maroon);color:#fff}
+.lensrow{display:flex;gap:14px;align-items:baseline;border-bottom:1px solid var(--line);padding:9px 0;font-size:20px}
+.lensrow b{font-family:var(--display);font-size:24px;color:var(--navy);min-width:215px;flex:none}
+.lensrow span.no{color:#b3a98b;font-style:italic}
+.qin{width:100%;font-family:var(--display);font-size:30px;padding:14px 18px;border:3px solid var(--maroon);border-radius:12px;color:var(--navy);margin:8px 0}
+.openers{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.openers button{font-family:var(--ui);font-weight:700;font-size:16px;color:var(--maroon);background:#fff;border:2px solid var(--maroon);border-radius:999px;padding:7px 16px;cursor:pointer}
+.ticks{list-style:none;padding:0;margin:12px 0}
+.ticks li{display:flex;gap:12px;align-items:center;font-size:21px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ticks li i{flex:none;width:26px;height:26px;border:3px solid var(--navy);border-radius:6px;font-style:normal;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;font-weight:700}
+.ticks li.on i{background:#2E7D32;border-color:#2E7D32}
+.ticks li.on i:before{content:"✓"}
+/* v2 additions */
+.pickrow{margin-top:10px;font-size:16px}.pickrow label{display:block;color:var(--muted);margin-bottom:4px}.pin{width:100%;font-family:var(--ui);font-size:18px;padding:8px 12px;border:2px solid var(--line);border-radius:8px}.pin:focus{border-color:var(--maroon);outline:none}
+.dbtns{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.addb,.ctxb{font-family:var(--ui);font-weight:700;font-size:15px;border-radius:999px;padding:8px 18px;cursor:pointer;border:2px solid var(--maroon);background:#fff;color:var(--maroon)}
+.doc.on .addb{background:var(--maroon);color:#fff}
+.ctxb{border-color:var(--navy);color:var(--navy)}
+.lk2{font-weight:700;font-size:15px;color:var(--blue);text-decoration:none;border:2px solid var(--blue);border-radius:999px;padding:8px 18px;background:#fff}
+.ctx{display:none;margin-top:12px;border-top:1px solid var(--line);padding-top:10px;font-size:18px}
+.doc.open .ctx{display:block}
+.cx{margin:8px 0}.cx>b{display:block;font-size:12.5px;letter-spacing:2px;text-transform:uppercase;color:var(--maroon);margin-bottom:2px}
+.cx ul{margin:2px 0 0;padding-left:22px}.cx li{margin:3px 0}
+.tchips{display:flex;gap:8px;flex-wrap:wrap}.tchips span{background:#FBEAEA;color:var(--maroon);border-radius:999px;padding:3px 12px;font-size:16px;font-weight:600}
+.pf{margin:6px 0 0;padding-left:22px}.pf li{margin:6px 0;font-size:20px}
+.use{margin-top:8px;font-size:17px;color:var(--muted);font-style:italic}
+.pick{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+.pk{font-family:var(--ui);font-weight:700;font-size:16px;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:999px;padding:8px 20px;cursor:pointer}
+.pk.on{background:var(--navy);color:#fff}.pk.seen:not(.on){border-color:#2E7D32;color:#2E7D32}
+.steps{font-size:17px;color:var(--muted);margin:2px 0 10px}
+.tile .how{display:block;margin-top:6px;font-size:18px;color:var(--muted)}
+.tile .how u{color:var(--blue);text-decoration:none;font-weight:700}
+.tile.show .how u{display:none}
+.tile .ex{display:none;margin-top:10px;background:#EAFBF3;border-left:5px solid #2E7D32;padding:8px 14px;border-radius:0 8px 8px 0;font-size:18px;color:var(--ink)}
+.tile.show .ex{display:block}
+.ans.plain{background:none;border-left:0;padding:0;margin-bottom:10px}
+.plan{margin:6px 0 4px}.plan .pr{display:flex;gap:12px;align-items:flex-start;background:#EAFBF3;border-left:6px solid #2E7D32;border-radius:0 10px 10px 0;padding:6px 16px;margin-bottom:5px;font-size:19px;line-height:1.35}
+.plan .pr i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:17px;margin-top:2px}
+.plan .pr>div>b:first-child{display:block;font-family:var(--display);font-size:22px;color:var(--navy)}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+.lk{font-weight:700;font-size:18px;color:var(--navy);background:var(--gold);text-decoration:none;border-radius:999px;padding:12px 24px}
+.exs .ex{margin-bottom:8px}
+.exq{display:block;width:100%;text-align:left;font-family:var(--display);font-size:25px;font-weight:600;color:var(--navy);background:#fff;border:2.5px solid var(--maroon);border-radius:12px;padding:10px 18px;cursor:pointer}
+.exq small{display:block;font-family:var(--ui);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--maroon)}
+.exs .ex.open .exq{background:#FFF6F6}
+.exa{display:none;background:#EAFBF3;border-left:6px solid #2E7D32;border-radius:0 10px 10px 0;padding:6px 18px 6px 6px;margin-top:4px}
+.exs .ex.open .exa{display:block}
+/* cover page */
+.coverwrap{display:none;background:#efe9d6;padding:18px 20px;overflow:auto;border-left:1px solid var(--line)}
+body.p2 .main.hascover .coverwrap{display:block}
+.cover{background:#fff;border:2px solid var(--navy);border-radius:4px;font-size:15px;box-shadow:0 6px 24px rgba(10,31,61,.15)}
+.cover .ch{background:var(--navy);color:#fff;text-align:center;padding:10px 12px}
+.cover .ch b{display:block;font-family:var(--display);font-size:20px;color:var(--gold);line-height:1.1}
+.cover .ch span{font-size:12px;letter-spacing:1px}
+.cr{display:flex;border-top:1px solid var(--line);transition:background .3s}
+.cr.flash{background:#FFF3C4}
+.cr.hot{outline:3px solid var(--maroon);outline-offset:-3px}
+.cl{width:34%;padding:8px 10px;background:var(--cream);font-weight:700;color:var(--navy);border-right:1px solid var(--line);font-size:13.5px}
+.cv{flex:1;padding:8px 10px;min-height:38px}
+.cv .ph{color:#b3a98b;font-style:italic}
+.cv .li{padding:2px 0;border-bottom:1px dotted var(--line)}
+.cv .li:last-child{border-bottom:0}
+.cv .li b{color:var(--navy)}
+.cv [contenteditable]{outline:none}
+.cv [contenteditable]:focus{background:#FFF9DA}
+.cv.q2{font-family:var(--display);font-size:19px;font-weight:600;color:var(--navy)}
+.sig{display:flex}
+.sig div{flex:1;padding:22px 10px 6px;border-right:1px solid var(--line);font-size:12px;color:var(--muted);text-align:center}
+.sig div:last-child{border-right:0}
+body.p2 .main.done.hascover{grid-template-columns:.7fr 1.3fr}
+.done .cover{font-size:15px}
+.done .cv{padding:5px 10px;min-height:0}
+.done .cl{padding:5px 10px}
+.done .cv .li{padding:1px 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.actions button{font-family:var(--ui);font-weight:700;font-size:16px;border-radius:999px;padding:11px 22px;cursor:pointer;border:2.5px solid var(--maroon);background:#fff;color:var(--maroon)}
+.actions button.pri{background:var(--maroon);color:#fff}
+.nav{flex:none;display:flex;align-items:center;gap:12px;padding:10px 22px;background:#fff;border-top:1px solid var(--line)}
+.nav button{font-family:var(--ui);font-weight:700;font-size:17px;border-radius:999px;padding:11px 28px;cursor:pointer;border:2.5px solid var(--navy);background:#fff;color:var(--navy)}
+.nav button.next{background:var(--navy);color:#fff}
+body.p2 .nav button.next{background:var(--maroon);border-color:var(--maroon)}
+.nav button[disabled]{opacity:.35;cursor:default}
+.nav .st{margin-left:auto;font-size:14px;color:var(--muted)}
+.todo{border:2px solid var(--navy);border-radius:14px;background:#fff;padding:14px 20px;margin:14px 0}
+@media (max-width:900px){body{font-size:17px}h1{font-size:38px}h2{font-size:32px}body.p2 .main.hascover{grid-template-columns:1fr}.docs,.tiles,.rowq{grid-template-columns:1fr}.stage{padding:18px}.divider{margin:-18px}.lensrow{flex-direction:column;gap:2px}.lensrow b{min-width:0}}
+@media print{
+ body{display:block;background:#fff}
+ .top,.prog,.nav,.main>.stage{display:none!important}
+ .main,.main.hascover{display:block!important}
+ .coverwrap{display:block!important;border:0;background:#fff;padding:0}
+ .cover{box-shadow:none;font-size:14px}
+ #kce-legal{display:none!important}
+}
+
+.main{grid-template-columns:1.1fr 1fr!important}
+.main.done{grid-template-columns:.7fr 1.3fr!important}
+.coverwrap{display:block!important}
+.pt{color:var(--maroon)}
+body{font-size:18px}
+.stage{padding:20px 28px 16px}
+h1{font-size:48px}h2{font-size:38px}
+.plan .pr{font-size:17.5px}
+.big{font-size:21px}
+.q{font-size:21px}
+.qrows{display:flex;flex-direction:column;gap:10px;margin:10px 0}
+.tile.qrow{display:grid;grid-template-columns:.9fr 1.5fr;gap:10px 22px;align-items:start;padding:12px 16px}
+.tile.qrow .qh{font-family:var(--display);font-size:25px;font-weight:700;color:var(--navy);line-height:1.1}
+.tile.qrow .qh i{display:inline-flex;vertical-align:middle;margin-right:8px;font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;align-items:center;justify-content:center;font-size:17px}
+.tile.qrow .how{display:block;font-family:var(--ui);font-size:15px;font-weight:400;color:var(--muted);margin-top:4px}
+.tile.qrow .tx{margin-top:0}
+.tile.qrow .tx ul{list-style:none;padding:0;margin:4px 0 0}
+.bigq{font-size:26px}
+@media (max-width:900px){.tile.qrow{grid-template-columns:1fr}}
+.tile .tx .mean{display:block;font-weight:700;color:var(--navy)}
+.tile .tx ul{margin:6px 0 0;padding-left:18px}
+.tile .tx li{margin:5px 0;font-size:17px}
+
+.cv .li span{display:block}
+body .nav button.next{background:var(--navy)}
+.prog i{background:var(--navy)!important}
+.main.oral{grid-template-columns:1.7fr .7fr!important}
+.mo{border:2px solid var(--line,#d8dde6);border-radius:12px;padding:6px 20px;margin:8px 0 12px;background:#fff}
+.mo-s{margin:10px 0}
+.mo-l{display:inline-block;font-family:var(--ui);font-size:13px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--maroon);margin-bottom:2px}
+.mo p{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+.mo em{font-style:italic}
+.tile.sb .qh{font-family:var(--ui);font-size:17px;font-weight:600;line-height:1.35;color:var(--navy)}
+.tile.sb .qh i{width:26px;height:26px;font-size:15px}
+.tile.sb .qh .how{font-weight:400;font-size:14px}
+.tile.sb .tx{font-size:17px}
+.tile.sb .why{margin-top:6px;font-size:15px;background:#EAFBF3;border-left:4px solid #2E7D32;padding:6px 12px;border-radius:0 8px 8px 0}
+@media (max-width:900px){.main,.main.done{grid-template-columns:1fr!important}}
+</style>
+</head>
+<body>
+<div class="top">
+ <div class="kc">KC</div>
+ <div style="color:#fff;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;margin-left:8px">Travel, Territories, and Borders · The Frontier</div>
+ <a class="nb" href="frontier-essay-notes.html" target="_blank" rel="noopener">Study Notes</a>
+</div>
+<div class="prog"><i id="bar"></i></div>
+<div class="main" id="main">
+ <div class="stage" id="stage"></div>
+ <aside class="coverwrap" id="coverwrap">
+  <div class="cover" id="cover">
+   <div class="ch"><b>Your essay plan</b><span>Travel, Territories, and Borders</span></div>
+   <div id="rows"></div>
+  </div>
+ </aside>
+</div>
+<div class="nav">
+ <button type="button" id="back">← Back</button>
+ <button type="button" id="next" class="next">Next →</button>
+ <span class="st" id="st"></span>
+</div>
+<script>
+(function(){
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function rev(btn,html,cls){return '<button class="rev" type="button">'+btn+'</button><div class="ans'+(cls?' '+cls:'')+'">'+html+'</div>'}
+var state={};
+var flashSec='',curHot='';
+function draw(){
+ var box=document.getElementById('rows');box.innerHTML='';
+ ROWS.forEach(function(r){
+  var ids=Object.keys(state).filter(function(k){return LINES[k].sec===r[0]}).sort(function(a,b){return LINES[a].o-LINES[b].o});
+  var row=document.createElement('div');row.className='cr'+(flashSec===r[0]?' flash':'')+(curHot===r[0]?' hot':'');row.setAttribute('data-r',r[0]);
+  var inner='';
+  if(!ids.length)inner='<span class="ph">…</span>';
+  ids.forEach(function(k){inner+='<div class="li"><span contenteditable="true" data-id="'+k+'">'+state[k]+'</span></div>'});
+  row.innerHTML='<div class="cl">'+r[1]+'</div><div class="cv'+(r[0]==='q'?' q2':'')+'">'+inner+'</div>';
+  box.appendChild(row);
+ });
+ flashSec='';
+}
+function put(id,html){state[id]=html;flashSec=LINES[id].sec;draw();
+ var f=document.querySelector('.cr.flash');if(f)setTimeout(function(){f.classList.remove('flash')},700)}
+function ctl(id,label){
+ var inn=state[id]!==undefined;
+ return '<div class="dbtns"><button class="addb'+(inn?' done':'')+'" type="button" data-add="'+id+'">'+(inn?'In outline ✓':(label||'Add to outline'))+'</button></div>'+
+ '<div class="pickrow"><label>Type the answer here, then press Use.</label><div class="dbtns"><input class="pin" data-in="'+id+'" placeholder="the answer"><button class="addb" type="button" data-use="'+id+'">Use</button></div></div>'}
+function moves(a){return '<div class="plan">'+a.map(function(m,i){return '<div class="pr"><i>'+(i+1)+'</i><div><b>'+m[0]+'</b>'+m[1].replace(/<i>/g,'<em>').replace(/<\/i>/g,'</em>')+'</div></div>'}).join('')+'</div>'}
+
+var S=[];function add(o){S.push(o)}
+var Q="Was the American frontier a reality, or a story that Americans told about themselves?";
+var ROWS=[['q','Essay question'],['o','Introduction'],['p1','Part I'],['p2','Part II'],['lk','Links'],['cl','Conclusion'],['ky','Key words']];
+var LINES={
+ q:{sec:'q',o:1,h:Q},
+ o1:{sec:'o',o:1,h:'<b>Hook:</b> In 1872, a painting showed a glowing woman leading settlers west, while a travel memoir laughed at its author’s “pitiful little” pistol.'},
+ o2:{sec:'o',o:2,h:'<b>Theme and question:</b> travel, territories and borders. “'+Q+'”'},
+ o3:{sec:'o',o:3,h:'<b>Thesis and roadmap:</b> it was both. The frontier was a real, hard journey, but Americans made it a heroic story that left out the people already there. I. The story (Gast, Turner). II. What it hides (Twain, Gast again).'},
+ p1t:{sec:'p1',o:0,h:'<b class="pt">I. The frontier as a heroic story</b>'},
+ p1a:{sec:'p1',o:1,h:'<b>Gast, <i>American Progress</i> (1872)</b>: Columbia carries a schoolbook and lays a telegraph wire. Light in the east, storm clouds in the west: progress brings light to a dark land.'},
+ p1b:{sec:'p1',o:2,h:'<b>Turner, the Frontier Thesis (1893)</b>: the frontier shaped Americans and gave them freedom, independence and equality. The idea spread into schools, politics and films.'},
+ p2t:{sec:'p2',o:0,h:'<b class="pt">II. What the story hides</b>'},
+ p2a:{sec:'p2',o:1,h:'<b>Twain, <i>Roughing It</i> (1872)</b>: the journey is real (twenty-five pounds of baggage, trunks sent back, revolvers), but not heroic: he laughs at his “pitiful little” pistol and at his unprepared fellow travelers.'},
+ p2b:{sec:'p2',o:2,h:'<b>Gast again</b>: Native Americans and the bison run into the dark, in the way of progress. <b>Turner</b> largely overlooked them, and later moved away from his own thesis.'},
+ lk1:{sec:'lk',o:1,h:'<b>Gast ↔ Twain</b>: both from 1872, both going west. Gast shows glory, Twain makes us laugh.'},
+ lk2:{sec:'lk',o:2,h:'<b>Turner ↔ Gast</b>: both tell the story of America moving west as progress, one in words, one in an image.'},
+ cl1:{sec:'cl',o:1,h:'To a large extent the frontier was a story Americans told about themselves. It was also real, as Twain shows, but the heroic version left out the people who paid its price.'},
+ ky:{sec:'ky',o:1,h:'settlers · Manifest Destiny · Columbia · telegraph · schoolbook · into the dark · twenty-five pounds · pitiful little · frontier thesis · closed · myth · overlooked'}
+};
+function tile2(n,t,hint,mean,why){return '<div class="tile qrow sb"><div class="qh"><i>'+n+'</i>'+t+'<span class="how">'+hint+' <u>Tap to check</u></span></div><div class="tx"><span class="mean">'+mean+'</span><div class="why"><b>Why:</b> '+why+'</div></div></div>'}
+
+add({k:'Today',hot:'',render:function(c){
+ c.innerHTML='<span class="kick">Today</span><h1>A new theme, and a formal essay.</h1>'+
+ '<div class="cards"><div class="card c1"><small>You have</small><b>Three documents</b>a painting, a travel memoir and a history thesis</div>'+
+ '<div class="card c2"><small>You will build</small><b>An essay plan</b>and say it in formal English, aloud</div></div>'+
+ '<p class="big">Your new theme is <b>Travel, Territories, and Borders</b>. The plan fills in on the right as we go. You are learning <b>a method</b> you can use on any documents.</p>'}});
+
+add({k:'Your documents',hot:'',render:function(c){
+ c.innerHTML='<span class="kick">Your week</span><h2>Three documents</h2>'+
+ '<div class="facts"><div class="fact"><b>Painting</b><span>John Gast, <i>American Progress</i>, 1872</span></div><div class="fact"><b>Travel memoir</b><span>Mark Twain, <i>Roughing It</i>, chapter 2, 1872</span></div><div class="fact"><b>History</b><span>Frederick Jackson Turner, the Frontier Thesis, 1893</span></div></div>'+
+ '<p class="big">Look at the three dates. What do you notice?</p>'+
+ rev('Show an answer','Two documents are from the same year, 1872, and both are about going west. Turner’s thesis comes twenty-one years later and explains the same story in words.','plain')}});
+
+add({k:'The painting',hot:'',render:function(c){
+ c.innerHTML='<span class="kick">The painting</span><h2><i>American Progress</i></h2><p class="steps">John Gast · painting · 1872</p>'+
+ '<img src="frontier-american-progress.jpg" alt="American Progress, a painting by John Gast, 1872: a woman in white floats west above settlers, wagons and trains, with dark clouds on the left" style="display:block;width:100%;max-height:36vh;object-fit:contain;border-radius:8px;margin:6px 0 10px">'+
+ '<div class="q">Describe it aloud in sixty seconds: left and right, light and dark, the woman, the people, the transport.</div>'+
+ rev('Show what to look for',moves([['Left and right','On the right (east): light, ships and a city. On the left (west): dark storm clouds over the mountains.'],['The woman','Columbia, a personification of the United States, floats west. She carries a schoolbook and lays a telegraph wire.'],['The people','Settlers, wagons, a stagecoach and trains move west. On the left, Native Americans and a herd of bison run into the dark.'],['The message','Progress, knowledge and technology bring light to a dark land. It is an allegory of Manifest Destiny: the idea that America was destined to expand west.']]),'plain')}});
+
+add({k:'Say it better',hot:'',render:function(c){
+ c.innerHTML='<span class="kick">Your sentences</span><h2>Say it better</h2><p class="big">These are your own sentences about the painting. Fix each one aloud, then tap to check.</p><div class="qrows">'+
+ tile2(1,'“On the right there is light who illuminates collon’s boats.”','Say it again.','On the right, light shines on the ships.','“Who” is for people. A <i>colon</i> in English is a punctuation mark: for people who settle a new land, say <b>settlers</b>.')+
+ tile2(2,'“On the middle we can see a white woman like she flies.”','Say it again.','In the middle, we can see a woman in white who looks as if she were flying.','<b>In</b> the middle. After “as if”, use <b>were</b>, not “like she flies”.')+
+ tile2(3,'“She leads the train which represents the American future.”','Say it again.','She leads the trains, which represent America’s future.','There are several trains, so “which <b>represent</b>”. Say “America’s future”.')+
+ tile2(4,'“On the left front we can see Native American who are represented like savage people.”','Say it again.','In the left foreground, we can see Native Americans, who are shown as “savages”.','<b>Foreground</b>, and Native Americans with an <b>s</b>. Use <b>as</b>, not “like”. The quotation marks show that “savages” is the painter’s view, not ours.')+
+ tile2(5,'“And on the middle front there are colons American who builds the future.”','Say it again.','In the middle foreground, American settlers are building the future.','<b>Settlers</b>, not “colons”. “Settlers who <b>build</b>”: plural subject, no s.')+
+ '</div>'}});
+
+add({k:'Your question',hot:'q',render:function(c){
+ function row(n,t,mean,ex){return '<div class="tile qrow"><div class="qh"><i>'+n+'</i>'+t+'<span class="how">What does this part ask? <u>Tap to check</u></span></div><div class="tx"><span class="mean">'+mean+'</span><ul>'+ex.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div></div>'}
+ c.innerHTML='<span class="kick">The essay question</span><h2>Take the question apart</h2><div class="bigq"><small>The question</small>'+Q+'</div>'+
+ '<p class="big">It has three parts. What does each one ask you to talk about?</p><div class="qrows">'+
+ row(1,'“a reality”','What really happened: the journey, the risks, the people.',['<b>Twain</b>: the travelers cut their baggage to twenty-five pounds, send their trunks back and carry revolvers.','<b>Gast</b>: Native Americans and bison run into the dark.'])+
+ row(2,'“a story”','An idea people repeat, a myth.',['<b>Gast</b>: Columbia brings light to a dark West.','<b>Turner</b>: the frontier made Americans free and equal.'])+
+ row(3,'“told about themselves”','Who tells it, and who is missing.',['Americans tell it, but in Gast’s painting the Native Americans are in the dark.','<b>Turner</b> largely overlooked them.'])+
+ '</div>'+ctl('q','Put the question in the plan').replace(/<div class="pickrow">[\s\S]*$/,'')}});
+
+add({k:'Choose a plan',hot:'',render:function(c){
+ var plans=[
+  ['A · Document by document','','Three blocks, one per document. Easy to say. Watch out: it can sound like a list, and the question is answered only at the end.'],
+  ['B · Two parts: story, then reality','','Part I: the frontier as a heroic story (Gast, Turner). Part II: what the story hides (Twain, Gast again). Good for “a reality or a story?”, because it answers both halves.'],
+  ['C · By date: 1872, then 1893','','Gast and Twain (1872), then Turner (1893). Clear on dates. Watch out: it hides the argument.']];
+ c.innerHTML='<span class="kick">The plan</span><h2>Choose a plan</h2><p class="big">Which plan would you pick for these documents, and why? Look at all three first.</p><div class="pick" id="pl"></div><div id="pp"></div>';
+ var bar=c.querySelector('#pl'),pp=c.querySelector('#pp');
+ plans.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.className='pk';b.textContent=p[0];b.onclick=function(){
+  [].forEach.call(bar.children,function(x,j){x.classList.toggle('on',i===j);if(i===j)x.classList.add('seen')});
+  pp.innerHTML='<p class="big" style="margin:10px 0">'+p[2]+'</p>'+(i===1?'<div class="dbtns"><button class="addb" type="button" data-plan="1">Add part titles to plan</button></div><p class="steps">Part I: Gast, Turner. Part II: Twain, Gast again.</p>':'')};bar.appendChild(b)});
+ }});
+
+function docStage(cfg){add({k:cfg.k,hot:cfg.hot,render:function(c){
+ c.innerHTML='<span class="kick">'+cfg.kick+'</span><h2>'+cfg.title+'</h2><p class="steps">'+cfg.meta+'</p>'+
+ '<div class="q">'+cfg.prompt+'</div><p class="steps">Say the four moves aloud. Then check.</p>'+
+ rev('Show a strong answer',moves(cfg.mv),'plain')+(cfg.extra||'')+ctl(cfg.id)}})}
+
+docStage({k:'Gast · the story',hot:'p1',kick:'Part I · Document',id:'p1a',title:'<i>American Progress</i>: the story',meta:'John Gast · painting · 1872',
+ prompt:'How does Gast tell the frontier as a story?',
+ mv:[['What it is','<i>American Progress</i>, an 1872 painting by John Gast, made for the travel-guide publisher George Crofutt. The woman in white is Columbia, a personification of the United States.'],
+ ['What it shows','Light in the east, with ships and a city. Dark storm clouds over the west. Columbia carries a schoolbook and lays a telegraph wire. Settlers, wagons, a stagecoach and trains move west.'],
+ ['How it answers my question','It tells the frontier as a story of progress: knowledge and technology bring light to a dark land. This is the myth, in an image.'],
+ ['Link','Turner: the same story, in words, twenty-one years later.']]});
+
+docStage({k:'Turner · the thesis',hot:'p1',kick:'Part I · Document',id:'p1b',title:'Turner and the Frontier Thesis',meta:'Frederick Jackson Turner · historian · 1893',
+ prompt:'What did Turner argue, and why did his idea spread?',
+ mv:[['What it is','In 1893, the historian Frederick Jackson Turner presented his Frontier Thesis at a meeting in Chicago.'],
+ ['What it shows','He argued that the frontier shaped Americans: it created values such as freedom, independence, individualism and equality, and a new American identity.'],
+ ['How it answers my question','He gives the story a serious voice. It spread into schools, politics and films, so many people believed it. This is how the frontier became a myth.'],
+ ['Link','Gast: the same story, in an image. But Turner largely overlooked Native Americans, and later moved away from his own thesis.']]});
+
+add({k:'Say it better 2',hot:'',render:function(c){
+ c.innerHTML='<span class="kick">Your paragraph</span><h2>Say it better, in formal English</h2><p class="big">These are sentences from your paragraph on Turner. Fix each one aloud, then tap to check.</p><div class="qrows">'+
+ tile2(1,'“Frederick Jackson Turner is a 19th century American historian and he had exposed his American thesis.”','Say it again.','Frederick Jackson Turner was a nineteenth-century American historian who presented the Frontier Thesis in 1893.','<b>Was</b> (he is no longer alive). <i>Expose</i> means to reveal a secret: say <b>present</b>. Give the date.')+
+ tile2(2,'“He create a very famous theory which show that it’s the conquest of the West shaped American identity.”','Say it again.','He created a very famous theory, which shows that the conquest of the West shaped American identity.','<b>Created</b> (past). “Which <b>shows</b>” (he, she, it: add s). After “shows that”, no “it’s”.')+
+ tile2(3,'“He thinks that when the first colons arrived in America they create new values…”','Say it again.','He argued that when the first settlers arrived in America, they created new values such as freedom, equality, independence and individualism.','<b>Argued</b> for an author’s idea. <b>Settlers</b>. Keep the tenses together: arrived, created.')+
+ tile2(4,'“His theory became very famous and influenced American politic like in 1960 John F. Kennedy used the idea…”','Say it again.','His theory became very famous and influenced American politics. For example, in 1960, John F. Kennedy spoke of a “New Frontier”.','<b>Politics</b> (with an s). <b>For example</b>, not “like”. “New Frontier” was Kennedy’s phrase in 1960.')+
+ tile2(5,'“But later Turner realised that his theory was totally wrong… but American continued to believe in his original thesis.”','Say it again.','Later, Turner moved away from his own thesis, but many Americans continued to believe in it.','Say what Turner <b>did</b>: he moved away from it and changed his ideas. <b>Americans</b> (plural). The American spelling is <i>realize</i>.')+
+ '</div>'}});
+
+docStage({k:'Twain · the reality',hot:'p2',kick:'Part II · Document',id:'p2a',title:'<i>Roughing It</i>: the journey',meta:'Mark Twain · travel memoir · 1872 · chapter 2',
+ prompt:'What does Twain’s chapter show about the real journey west, and what is his tone?',
+ mv:[['What it is','<i>Roughing It</i> (1872), chapter 2. Mark Twain and his brother start a stagecoach journey from St. Joseph, Missouri, to Carson City, Nevada.'],
+ ['What it shows','Each traveler may take only twenty-five pounds, so they send their trunks back to St. Louis and keep rough clothes, blankets, tobacco and revolvers. Twain’s own pistol is a “pitiful little Smith &amp; Wesson’s seven-shooter”, and George Bemis’s revolver once hit a mule.'],
+ ['How it answers my question','The journey is real and needs preparation, and they fear danger. But it is not heroic: the travelers are unprepared, and Twain laughs at them and at himself. The tone is humorous and ironic.'],
+ ['Link','Gast (the same year): glory on one side, laughter on the other.']],
+ extra:rev('Show a quote that proves the tone','“armed to the teeth with a pitiful little Smith &amp; Wesson’s seven-shooter”: <i>armed to the teeth</i> sounds fierce, but <i>pitiful little</i> makes the pistol small. That contrast is the irony.','plain')});
+
+docStage({k:'Gast · in the dark',hot:'p2',kick:'Part II · Document',id:'p2b',title:'<i>American Progress</i>: who is in the dark?',meta:'John Gast · painting · 1872 · a second look',
+ prompt:'Who is not part of the story that Gast tells?',
+ mv:[['What it is','The same painting, a second time, to look at the left side.'],
+ ['What it shows','A group of Native Americans and a herd of bison run into the dark, away from the settlers. A bear also growls at the settlers in the foreground.'],
+ ['How it answers my question','The Native Americans are in the way of progress, and the painting presents this as natural. The story hides what the frontier cost them.'],
+ ['Link','Turner: he largely overlooked them too.']]});
+
+add({k:'Links',hot:'lk',render:function(c){
+ c.innerHTML='<span class="kick">Between documents</span><h2>Make two links</h2><p class="big">Pick two pairs that agree or disagree in an interesting way. Say each link out loud.</p>'+
+ '<div class="q">Gast and Twain</div>'+rev('Show a strong link','Both are from 1872 and both go west. Gast shows glory, with a goddess of progress. Twain shows ordinary, unprepared travelers and laughs. Whereas Gast celebrates, Twain makes us smile.','plain')+ctl('lk1')+
+ '<div class="q" style="margin-top:14px">Turner and Gast</div>'+rev('Show a strong link','Both tell the story of America moving west as progress. Turner explains it in words and Gast shows it in an image, and neither gives the Native Americans a voice.','plain')+ctl('lk2')}});
+
+add({k:'Introduction',hot:'o',render:function(c){
+ c.innerHTML='<span class="kick">Formal essay</span><h2>The introduction</h2><p class="big">An introduction has four jobs: a hook, the theme and question, your thesis, and a roadmap. Try each one aloud, then check.</p>'+
+ '<div class="q">The hook: one precise detail from your documents.</div>'+rev('Show a possible answer','“In 1872, a painting showed a glowing woman leading settlers west, while a travel memoir laughed at its author’s “pitiful little” pistol.”','plain')+ctl('o1')+
+ '<div class="q" style="margin-top:12px">The theme and question.</div>'+rev('Show a possible answer','“The theme is travel, territories and borders. My question is: '+Q+'”','plain')+ctl('o2')+
+ '<div class="q" style="margin-top:12px">Your thesis and roadmap: your answer, then your two parts.</div>'+rev('Show a possible answer','“I will argue that it was both. The frontier was a real, hard journey, but Americans turned it into a heroic story that left out the people who were already there. First, I will look at the story, with Gast and Turner. Then I will show what it hides, with Twain and a second look at Gast.”','plain')+ctl('o3')}});
+
+add({k:'Conclusion',hot:'cl',render:function(c){
+ c.innerHTML='<span class="kick">Formal essay</span><h2>The conclusion</h2><p class="big">Answer the question with “to what extent” in mind: not yes or no, but “to a large extent, but…”. Say your conclusion aloud, then check.</p>'+
+ '<div class="q">So: was the frontier a reality, or a story?</div>'+rev('Show a possible answer','“To a large extent, then, the frontier was a story Americans told about themselves. It was also real, as Twain shows, but the heroic version left out the people who paid its price.”','plain')+ctl('cl1')}});
+
+add({k:'Grammar',hot:'',render:function(c){
+ c.innerHTML='<span class="kick">Grammar</span><h2>Your three grammar points, with your documents</h2><p class="big">You studied these in class. Say each sentence aloud, then tap to see why it works.</p><div class="qrows">'+
+ tile2(1,'had + past participle','Say it with Twain.','Before they left St. Joseph, they had shipped their trunks back to St. Louis.','The past perfect shows the earlier action: first they <b>shipped</b> the trunks, then they <b>left</b>.')+
+ tile2(2,'neither … nor','Say it with the two revolvers.','Neither Twain’s pistol nor Bemis’s revolver is reliable.','<b>Neither … nor</b> already means “not”, so the verb is positive. French: <i>ni … ni</i>.')+
+ tile2(3,'would, after a past verb','Say it with the baggage.','Twain knew that the twenty-five-pound limit would force them to leave their trunks behind.','After a past verb (<b>knew</b>), the future becomes <b>would</b>. This is the sequence of tenses: <i>concordance des temps</i>.')+
+ '</div>'}});
+
+add({k:'Formal voice',hot:'ky',render:function(c){
+ c.innerHTML='<span class="kick">Formal essay</span><h2>Sound formal</h2><p class="big">Use these in your essay and say them aloud. Then add your key words.</p>'+
+ moves([['Link your ideas','Moreover · However · Whereas · Yet · As a result · This shows that'],['Be careful with strong claims','It can be argued that… · This suggests that… · largely · to a large extent'],['Stay formal','No contractions (“it is”, “does not”). Say “Native Americans” and “settlers”. Use “as”, not “like”, to compare.'],['Name your sources','In <i>American Progress</i> (1872), Gast shows… · According to Turner… · Twain writes that…']])+
+ '<div class="q" style="margin-top:12px">Which words would you keep as key words?</div>'+rev('Show a possible list','settlers · Manifest Destiny · Columbia · telegraph · schoolbook · into the dark · twenty-five pounds · pitiful little · frontier thesis · closed · myth · overlooked','plain')+ctl('ky')}});
+
+add({k:'Complete',hot:'',done:true,render:function(c){
+ c.innerHTML='<span class="kick">Done</span><h1>Your essay plan is complete.</h1><p class="big">Read it once from top to bottom. Does every part answer the question?</p>'+
+ '<div class="actions"><button class="pri" type="button" id="pr">Print / save as PDF</button><button type="button" id="cp">Copy as text</button></div>'+
+ '<div class="todo"><b>Before next time:</b><ol class="pf"><li>Write your introduction as a paragraph, in formal English, from the plan.</li><li>Say your plan aloud twice, using only the key words. This is speaking practice: use English out loud.</li><li>Ask your teacher what the mock exam asks for: the format, the length and the time.</li></ol></div>';
+ c.querySelector('#pr').onclick=function(){window.print()};
+ c.querySelector('#cp').onclick=function(){
+  var t='YOUR ESSAY PLAN\n\n';ROWS.forEach(function(r){var ids=Object.keys(state).filter(function(k){return LINES[k].sec===r[0]}).sort(function(a,b){return LINES[a].o-LINES[b].o});
+   if(ids.length){t+=r[1].toUpperCase()+'\n';ids.forEach(function(k){var d=document.createElement('div');d.innerHTML=state[k];t+='- '+d.textContent+'\n'});t+='\n'}});
+  var cb=c.querySelector('#cp');
+  function ok(){cb.textContent='Copied ✓'}
+  function fb(){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var r=false;try{r=document.execCommand('copy')}catch(e){}document.body.removeChild(ta);if(r)ok();else cb.textContent='Select the outline and copy it'}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,fb);else fb()}}});
+
+
+add({k:'Model essay',hot:'',oral:true,render:function(c){
+ var P=function(l,t){return '<div class="mo-s"><span class="mo-l">'+l+'</span><p>'+t+'</p></div>'};
+ c.innerHTML='<span class="kick">A model</span><h1>One possible essay</h1><p class="big">This is what a plan like yours can become, in formal English. Read it aloud, then write yours in your own words.</p><div class="mo">'+
+ P('Introduction','In 1872, a painting and a travel memoir looked at the same American West in very different ways. One showed a glowing woman in white leading settlers toward progress; the other showed a traveler armed with a “pitiful little” pistol. Under the theme of travel, territories and borders, this raises a question: was the American frontier a reality, or a story that Americans told about themselves? I will argue that it was both. The frontier was a real and difficult journey, but Americans turned it into a heroic story that left out the people who were already there. First, I will examine how John Gast and Frederick Jackson Turner tell that story. Then I will show what it hides, using Mark Twain and a second look at Gast.')+
+ P('I · The frontier as a heroic story','Gast’s painting <em>American Progress</em> (1872) presents the West as a stage for progress. In the east, light falls on ships and a city; in the west, dark storm clouds hang over the land. Between them floats Columbia, a personification of the United States, carrying a schoolbook and laying a telegraph wire, while settlers, wagons and trains move west below her. Knowledge and technology seem to bring light to a dark land.</p><p>Turner expressed the same idea in words twenty-one years later. In 1893, he argued that the frontier had shaped Americans, giving them values such as freedom, independence and equality. His thesis spread into schools, politics and films, so the story became widely believed. Gast and Turner therefore make the frontier a story of progress and of a new national identity.')+
+ P('II · What the story hides','Yet the reality looks different. In <em>Roughing It</em> (1872), Twain describes leaving St. Joseph by stagecoach with only twenty-five pounds of baggage each, so that he and his brother send their trunks back to St. Louis. They prepare for danger with revolvers, but Twain laughs at his own, a “pitiful little Smith &amp; Wesson’s seven-shooter.” The journey is real, but it is far from heroic: the travelers are unprepared.</p><p>Moreover, the story hides people. In Gast’s painting, Native Americans and a herd of bison run into the darkness, away from the settlers, as if they were simply in the way of progress. Turner, too, largely overlooked the violence done to Native Americans, and he later moved away from his own thesis.')+
+ P('Conclusion','To a large extent, then, the frontier was a story Americans told about themselves. It was also real, as Twain shows, but the heroic version left out the people who paid its price. Whereas Gast celebrates and Twain laughs, we must ask who is missing from the picture.')+
+ '</div><div class="todo"><b>Notice:</b><ol class="pf"><li>The introduction gives a hook, the theme, the question, a thesis and a roadmap.</li><li>Each paragraph names the document, says what it shows, and goes back to the question.</li><li>Links are made with “the same idea in words”, “yet”, “moreover” and “whereas”.</li><li>The conclusion answers “to what extent”: “to a large extent, but…”.</li></ol></div>';
+}});
+
+/* navigation */
+var idx=0,stage=document.getElementById('stage');
+function hot(r){curHot=r;draw()}
+function go(i){if(i<0||i>=S.length)return;idx=i;var s=S[i];stage.innerHTML='';var c=document.createElement('div');stage.appendChild(c);s.render(c);
+ document.getElementById('main').classList.toggle('done',!!s.done);
+ document.getElementById('main').classList.toggle('oral',!!s.oral);
+ hot(s.hot||'');
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';
+ document.getElementById('back').disabled=(i===0);document.getElementById('next').disabled=(i===S.length-1);
+ document.getElementById('st').textContent=s.k+'  ·  '+(i+1)+' / '+S.length;stage.scrollTop=0;
+ try{history.replaceState(null,'','#s'+(i+1))}catch(e){}}
+document.getElementById('next').onclick=function(){go(idx+1)};
+document.getElementById('back').onclick=function(){go(idx-1)};
+document.addEventListener('keydown',function(e){if(e.target&&(e.target.tagName==='INPUT'||e.target.isContentEditable))return;
+ if(e.key==='ArrowRight'||e.key==='PageDown')go(idx+1);if(e.key==='ArrowLeft'||e.key==='PageUp')go(idx-1)});
+document.addEventListener('input',function(e){var id=e.target.getAttribute&&e.target.getAttribute('data-id');if(id)state[id]=e.target.innerHTML});
+document.addEventListener('click',function(e){
+ var b=e.target.closest('button.rev');if(b){var a=b.nextElementSibling;if(a){a.classList.toggle('show');var sh=a.classList.contains('show');b.textContent=b.textContent.replace(/^(Show|Hide)/,sh?'Hide':'Show')}return}
+ var t=e.target.closest('.tile');if(t){t.classList.toggle('show');return}
+ var ad=e.target.closest('[data-add]');if(ad){if(ad.classList.contains('done'))return;ad.classList.add('done');put(ad.getAttribute('data-add'),LINES[ad.getAttribute('data-add')].h);ad.textContent='In outline ✓';return}
+ var us=e.target.closest('[data-use]');if(us){var id=us.getAttribute('data-use'),inp=document.querySelector('[data-in="'+id+'"]');if(inp&&inp.value.trim()){var m=LINES[id].h.match(/^<b>[\s\S]*?<\/b>:?/);put(id,(m?m[0]+' ':'')+esc(inp.value.trim()));us.textContent='Used ✓';inp.blur();var ab=document.querySelector('[data-add="'+id+'"]');if(ab){ab.classList.add('done');ab.textContent='In outline ✓'}}return}
+ var pl=e.target.closest('[data-plan]');if(pl){put('p1t',LINES.p1t.h);put('p2t',LINES.p2t.h);pl.textContent='Added ✓';return}
+ var li=e.target.closest('.ticks li');if(li)li.classList.toggle('on')});
+draw();
+var st=parseInt((location.hash||'').replace('#s',''),10);
+go(st>0&&st<=S.length?st-1:0);
+})();
+</script>
+<div id="kce-legal" style="display:block;clear:both;box-sizing:border-box;width:100%;margin:0;padding:10px 16px;background:#0A1F3D;color:#C9A84C;font:12px/1.4 Arial,sans-serif;text-align:center">&copy; 2026 KingCretot Experience. All rights reserved. Licensed for KCE students only. Do not copy, share or distribute.</div><script>(function(){var e=document.getElementById("kce-legal");if(!e)return;function place(){var r=document.documentElement,b=document.body,t=null,best=0,a=b?b.getElementsByTagName("*"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x===e||e.contains(x))continue;if(x.scrollHeight>x.clientHeight+20&&x.clientHeight>innerHeight*0.5&&x.clientWidth>innerWidth*0.5){var o=getComputedStyle(x).overflowY;if((o==="auto"||o==="scroll")&&x.clientHeight*x.clientWidth>best){best=x.clientHeight*x.clientWidth;t=x}}}if(!t&&b){var bs=getComputedStyle(b),hs=getComputedStyle(r);if(/(hidden|clip)/.test(hs.overflowY)||(/(auto|scroll)/.test(bs.overflowY)&&b.scrollHeight>b.clientHeight+1))t=b;else t=r}if(t&&e.parentNode!==t)t.appendChild(e);var h=0;for(var j=0;j<a.length;j++){var s=getComputedStyle(a[j]);if(s.position==="fixed"&&s.display!=="none"&&s.visibility!=="hidden"&&!e.contains(a[j])){var q=a[j].getBoundingClientRect();if(q.height>0&&q.height<200&&q.bottom>=innerHeight-2&&q.width>innerWidth*0.5)h=Math.max(h,q.height)}}e.style.marginBottom=h?h+"px":"0"}if(document.readyState==="complete")setTimeout(place,50);else addEventListener("load",function(){setTimeout(place,50)})})();</script>
+</body>
+</html>
