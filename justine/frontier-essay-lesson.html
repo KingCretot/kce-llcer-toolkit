@@ -278,6 +278,7 @@ var LINES={
  lk1:{sec:'lk',o:1,h:'<b>Gast ↔ Twain</b>: both from 1872, both going west. Gast shows glory, Twain makes us laugh.'},
  lk2:{sec:'lk',o:2,h:'<b>Turner ↔ Gast</b>: both tell the story of America moving west as progress, one in words, one in an image.'},
  cl1:{sec:'cl',o:1,h:'To a large extent the frontier was a story Americans told about themselves. It was also real, as Twain shows, but the heroic version left out the people who paid its price.'},
+ cl2:{sec:'cl',o:2,h:'<b>Missing voices:</b> Native nations, enslaved Black Americans and Chinese railroad workers did not tell this story, so we must ask whose voices are missing.'},
  ky:{sec:'ky',o:1,h:'settlers · Manifest Destiny · Columbia · telegraph · schoolbook · into the dark · twenty-five pounds · pitiful little · frontier thesis · closed · myth · overlooked'}
 };
 function tile2(n,t,hint,mean,why){return '<div class="tile qrow sb"><div class="qh"><i>'+n+'</i>'+t+'<span class="how">'+hint+' <u>Tap to check</u></span></div><div class="tx"><span class="mean">'+mean+'</span><div class="why"><b>Why:</b> '+why+'</div></div></div>'}
@@ -315,7 +316,7 @@ add({k:'Your question',hot:'q',render:function(c){
  '<p class="big">It has three parts. What does each one ask you to talk about?</p><div class="qrows">'+
  row(1,'“a reality”','What really happened: the journey, the risks, the people.',['<b>Twain</b>: the travelers cut their baggage to twenty-five pounds, send their trunks back and carry revolvers.','<b>Gast</b>: Native Americans and bison run into the dark.'])+
  row(2,'“a story”','An idea people repeat, a myth.',['<b>Gast</b>: Columbia brings light to a dark West.','<b>Turner</b>: the frontier made Americans free and equal.'])+
- row(3,'“told about themselves”','Who tells it, and who is missing.',['Americans tell it, but in Gast’s painting the Native Americans are in the dark.','<b>Turner</b> largely overlooked them.'])+
+ row(3,'“told about themselves”','Who tells it, and who is missing.',['Americans tell it, but in Gast’s painting the Native Americans are in the dark.','<b>Turner</b> largely overlooked them.','Ask yourself: who is “themselves”? Not everyone who lived in America told this story.'])+
  '</div>'+ctl('q','Put the question in the plan').replace(/<div class="pickrow">[\s\S]*$/,'')}});
 
 add({k:'Choose a plan',hot:'',render:function(c){
@@ -372,6 +373,17 @@ docStage({k:'Gast · in the dark',hot:'p2',kick:'Part II · Document',id:'p2b',t
  ['What it shows','A group of Native Americans and a herd of bison run into the dark, away from the settlers. A bear also growls at the settlers in the foreground.'],
  ['How it answers my question','The Native Americans are in the way of progress, and the painting presents this as natural. The story hides what the frontier cost them.'],
  ['Link','Turner: he largely overlooked them too.']]});
+
+add({k:'Whose voices?',hot:'cl',render:function(c){
+ c.innerHTML='<span class="kick">A closer look</span><h2>Whose voices are missing?</h2>'+
+ '<p class="big">Gast, Turner and Twain all tell the story from one side. Who is missing? Name every group you can think of, aloud.</p>'+
+ rev('Show some answers',moves([['Native nations','For them there was no frontier, only home. In Gast they run into the dark, Turner largely overlooked them, and in Twain they are a danger to prepare for.'],['Enslaved and free Black Americans','Whether the new western territories would be slave or free helped cause the Civil War, and Twain’s journey began in 1861 in Missouri, a slave state. None of the three documents makes them part of the story.'],['Chinese railroad workers','Chinese laborers built much of the Central Pacific Railroad. Gast paints the railroad and the telegraph. Where are the workers?'],['Mexican residents','Many people already lived in the lands the United States took from Mexico in 1848.']]),'plain')+
+ '<div class="q" style="margin-top:14px">Look at the word “themselves” in the essay question. Who tells this story?</div>'+
+ rev('Show a thought','Settlers told it, and the people it left out did not. So a more exact question would be: “a story that settlers told about themselves”. Native nations and enslaved people were part of America too, but they did not write this story.','plain')+
+ '<div class="q" style="margin-top:14px">Two voices you could listen to (optional)</div>'+
+ moves([['Frederick Douglass, 1852','A speech called “What to the Slave Is the Fourth of July?” It asks what America’s celebration of itself means to people who are enslaved.'],['Chief Joseph, 1877','A short surrender speech, as it was recorded: a Native leader speaking for himself.']])+
+ '<div class="q" style="margin-top:14px">Can you add one sentence to your conclusion about who is missing?</div>'+
+ rev('Show a possible answer','“Native nations, enslaved Black Americans and Chinese railroad workers did not tell this story, so we must ask whose voices are missing.”','plain')+ctl('cl2','Add to conclusion')}});
 
 add({k:'Links',hot:'lk',render:function(c){
  c.innerHTML='<span class="kick">Between documents</span><h2>Make two links</h2><p class="big">Pick two pairs that agree or disagree in an interesting way. Say each link out loud.</p>'+
